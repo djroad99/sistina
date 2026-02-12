@@ -1,0 +1,27 @@
+{
+  "project": "Sistina",
+  "data_structure": {
+    "nodes": [
+      {
+        "id": "string",
+        "label": "string (용어명)",
+        "category": "computing_thinking | architecture | schema | module | exception",
+        "data": {
+          "definition": "string (핵심 요약)",
+          "importance": "high | medium | low"
+        },
+        "status": "locked | available | completed",
+        "position": { "x": "number", "y": "number" }
+      }
+    ],
+    "edges": [
+      {
+        "id": "string",
+        "source": "string (부모 노드 id)",
+        "target": "string (자식 노드 id)",
+        "label": "requires",
+        "animated": "boolean (학습 가능 시 활성화)"
+      }
+    ]
+  }
+}
